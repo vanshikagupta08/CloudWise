@@ -5,6 +5,10 @@ A complete, full-stack Cloud Computing hackathon application for estimating, mon
 ## Tech Stack
 - **Frontend (`frontend/`)**: React 18, Vite, Tailwind CSS, Recharts, Lucide Icons
 - **Backend (`backend/`)**: Node.js, Express, Zod validation, atomic local JSON persistence (`backend/data/db.json`) — zero external credentials required for hackathon demos (cleanly swappable for Supabase/PostgreSQL later)
+- ## Architecture
+
+![CloudWise Architecture](./<img width="7910" height="2150" alt="Vercel React Deployment Architecture-2026-12-19-211108" src="https://github.com/user-attachments/assets/7c610ea2-f7f7-4206-8fc8-f00589fe7ebf" />
+)
 
 ## Features
 1. **Overview Dashboard**: Live KPIs (Monthly Spend, Potential Savings, Fleet Efficiency Score, Carbon Footprint), spend trend vs optimized baseline & forecast (`7D / 30D / 3M / 12M`), provider donut chart, service breakdown bar chart, quick-apply savings actions, and live budget health strip.
