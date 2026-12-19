@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.local
+backend/data/db.json
+*.log
+.DS_Store
+
+.env.*
+!.env.example
